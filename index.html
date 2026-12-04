@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Папе от Иры</title>
+<style>
+:root{color-scheme:dark;--ink:#fff5e3;--muted:#c5cfbd;--gold:#ffcb86;--line:#52635a;--panel:#1b2926}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#101a18;font:1rem/1.6 system-ui,sans-serif}a{color:inherit}main,.nav{width:min(1050px,calc(100% - 2rem));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.2rem 0}.nav div{display:flex;gap:1.2rem;flex-wrap:wrap}.nav a{text-decoration:none}.brand,.eyebrow{color:var(--gold);letter-spacing:.13em;text-transform:uppercase;font-size:.8rem}header{background:radial-gradient(ellipse at 82% 55%,#375447,transparent 58%),linear-gradient(150deg,#192c25,#141d19);border-bottom:1px solid var(--line);overflow:hidden}.hero{position:relative;width:min(1050px,calc(100% - 2rem));margin:auto;padding:clamp(3rem,9vw,7rem) 0}.hero-copy{position:relative;z-index:1}.orbit{position:absolute;right:4%;top:19%;width:clamp(9rem,28vw,20rem);aspect-ratio:1;border:1px solid #d5af6c65;border-radius:50%;display:grid;place-items:center;color:var(--gold);font:clamp(3rem,10vw,8rem) Georgia;opacity:.65}.orbit::before,.orbit::after{content:'';position:absolute;inset:12%;border:1px solid #d5af6c65;border-radius:50%;transform:rotate(-30deg) scaleX(.55)}.orbit::after{transform:rotate(30deg) scaleX(.55)}.orbit span{animation:breathe 4s ease-in-out infinite}@keyframes breathe{50%{transform:scale(1.13) rotate(8deg)}}h1,h2,h3{font-family:Georgia,serif;line-height:1.05;font-weight:500}h1{font-size:clamp(3rem,9vw,7rem);margin:.12em 0;letter-spacing:-.055em}h2{font-size:clamp(2rem,5vw,3.8rem);margin:0 0 .4em}h3{font-size:1.55rem;margin:0 0 .4em}p{color:var(--muted);max-width:60ch}button,.cta{border:1px solid var(--line);border-radius:.7rem;background:#253831;color:var(--ink);font:inherit;padding:.65rem .95rem;text-decoration:none;cursor:pointer;min-height:44px}.cta{display:inline-block;background:var(--gold);color:#242016;font-weight:700}button:hover:not(:disabled),button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}button:disabled{cursor:default}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}section{margin:clamp(2.6rem,6vw,5rem) 0}.progress{display:flex;gap:.8rem 1.2rem;align-items:center;flex-wrap:wrap;margin:1.4rem 0}progress{width:min(340px,100%);height:12px;accent-color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}.card{background:var(--panel);border:1px solid var(--line);border-radius:1.2rem;padding:1.25rem}.card.play{display:flex;flex-direction:column;min-height:205px}.card.play button{align-self:flex-start;margin-top:auto}.card.play p{margin:.25rem 0 1rem}.badge{display:block;color:var(--gold);font-size:.82rem;margin-bottom:.6rem}.letter{background:#f6e8cd;color:#30251d;padding:clamp(1.5rem,5vw,3rem);border-radius:1.2rem}.letter p{color:#4a3c31}.final{border-color:#aa8652;background:radial-gradient(ellipse at 90% 15%,#4c3b28,transparent 60%),var(--panel)}footer{padding:0 0 2rem;color:var(--muted)}dialog{width:min(550px,calc(100% - 1.5rem));max-height:calc(100% - 1.5rem);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:1.2rem;padding:clamp(1rem,4vw,2rem);overscroll-behavior:contain}dialog[open]{animation:arrive .25s ease-out}dialog::backdrop{background:#09110ee0;backdrop-filter:blur(5px)}@keyframes arrive{from{opacity:0;transform:translateY(12px) scale(.98)}}.dialog-head{display:flex;gap:.7rem;align-items:start;justify-content:space-between}.dialog-head h2{font-size:clamp(1.8rem,5vw,2.7rem)}.board{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}.board.four{grid-template-columns:repeat(4,1fr)}.board button{min-height:55px;padding:.3rem}.large button{font-size:1.5rem}.board button.on,.board button.matched{background:#6b542d;color:#fff4d6;border-color:var(--gold)}.stack{display:grid;gap:.5rem}.notice{min-height:3em}.reward{color:var(--gold);animation:arrive .35s ease-out}.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}.confetti i{position:absolute;top:-15px;left:var(--x);width:8px;height:13px;background:var(--color);animation:fall var(--time) var(--delay) ease-in forwards}@keyframes fall{to{transform:translate(var(--drift),110vh) rotate(620deg)}}@media(max-width:620px){.orbit{top:12%;right:0;opacity:.23}}@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.card.play{transition:transform .2s,border-color .2s}.card.play:hover{transform:translateY(-3px);border-color:#a58a61}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Навигация"><a class="brand" href="#top">Папе от Иры</a><div><a href="#games">Игры</a><a href="#collection">Пожелания</a><a href="#letter">Письмо</a></div></nav>
+<header id="top"><div class="hero"><div class="orbit" aria-hidden="true"><span>✦</span></div><div class="hero-copy"><h1>Папа, с днём<br>рождения!</h1><p>Пока между нами расстояние, отправляю тебе подарок по ссылке. Внутри шесть игр, мои пожелания и письмо. Начинай с любой игры.</p><a class="cta" href="#games">Открыть подарок</a></div></div></header>
+<main>
+<section id="games"><h2>Выбирай игру</h2><div class="progress"><progress id="progress" max="6" value="0" aria-label="Открытые пожелания"></progress><span id="count" aria-live="polite"></span></div><div class="grid" id="game-list"></div></section>
+<section id="collection"><h2>Твои пожелания</h2><div class="grid" id="wish-list"></div></section>
+<section id="letter" class="letter"><h2>Письмо для тебя</h2><p>Папа, с днём рождения! Желаю тебе побольше дней, когда можно проснуться без будильника, спокойно выпить кофе и уже потом решить, чем заняться.</p><p>Мне хочется чаще слышать твой голос и рассказывать тебе всякие мелочи, которые обычно оставляю на потом. А когда увидимся, первым делом обниму тебя.</p><p>Люблю тебя. Твоя Ира.</p></section>
+<section class="card final"><h2>Последний сюрприз</h2><p id="final-copy">Откроется, когда соберёшь все пожелания.</p><button class="cta" id="final-button" type="button" hidden>Открыть сюрприз</button></section>
+<footer>С днём рождения, папа!</footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title">
+<div class="dialog-head"><h2 id="dialog-title"></h2><button id="close" type="button" aria-label="Закрыть">✕</button></div>
+<p id="instructions"></p><div id="play"></div><p class="notice" id="notice" role="status"></p><button id="again" type="button" hidden>Сыграть ещё раз</button>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+</dialog>
+<script>
+const find = (selector) => document.querySelector(selector);
+const dialog = find('#dialog');
+const play = find('#play');
+const notice = find('#notice');
+const again = find('#again');
+const colors = ['#ffcb86','#a8d5af','#ffae99','#f7e8c1'];
+const storageKey = 'papa-birthday-wishes-v2';
+const games = [
+  {id:'envelopes', name:'Почта для папы', description:'Открой три конверта и собери письмо.', wish:'Желаю, чтобы рядом всегда были люди, которым можно позвонить просто так.', start:envelopes},
+  {id:'pairs', name:'Найди пары', description:'Найди четыре пары среди закрытых карточек.', wish:'Пусть у тебя будет больше встреч, после которых ещё долго улыбаешься.', start:memory},
+  {id:'word', name:'Собери слово', description:'Расставь перемешанные буквы по порядку.', wish:'Желаю крепкого здоровья и сил на всё, что тебе самому хочется попробовать.', start:word},
+  {id:'stars', name:'Звёздная охота', description:'Найди пять звёзд на поле.', wish:'Пусть найдётся время на одну мечту, которую ты давно откладывал.', start:stars},
+  {id:'lights', name:'Повтори огоньки', description:'Запомни последовательность сигналов и повтори её.', wish:'Пусть в твоих днях будет больше простых радостей и меньше спешки.', start:lights},
+  {id:'quiz', name:'Праздничная викторина', description:'Ответь на три вопроса. Ошибиться можно.', wish:'Желаю тебе почаще смеяться до слёз. А ещё желаю нам побольше времени вместе.', start:quiz}
+];
+const unlocked = new Set();
+const timers = new Set();
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey) || '[]');
+  if (Array.isArray(saved)) games.forEach((game) => {
+    if (saved.includes(game.id)) unlocked.add(game.id);
+  });
+} catch {}
+function later(action, delay) {
+  const timer = setTimeout(() => {
+    timers.delete(timer);
+    action();
+  }, delay);
+  timers.add(timer);
+}
+function clearTimers() {
+  timers.forEach((timer) => clearTimeout(timer));
+  timers.clear();
+}
+function element(tag, value, className) {
+  const item = document.createElement(tag);
+  item.textContent = value;
+  if (className) item.className = className;
+  return item;
+}
+function button(label, action, parent = play) {
+  const item = element('button', label);
+  item.type = 'button';
+  item.onclick = () => action(item);
+  parent.append(item);
+  return item;
+}
+function shuffle(values) {
+  const result = [...values];
+  for (let index = result.length - 1; index > 0; index--) {
+    const swap = Math.floor(Math.random() * (index + 1));
+    [result[index], result[swap]] = [result[swap], result[index]];
+  }
+  return result;
+}
+function board(style = '') {
+  const grid = element('div', '', 'board ' + style);
+  play.append(grid);
+  return grid;
+}
+function render() {
+  find('#progress').value = unlocked.size;
+  find('#count').textContent = 'Открыто ' + unlocked.size + ' из ' + games.length;
+  find('#game-list').replaceChildren();
+  find('#wish-list').replaceChildren();
+  games.forEach((game) => {
+    const done = unlocked.has(game.id);
+    const card = element('article', '', 'card play');
+    card.append(element('span', done ? 'Пожелание открыто' : 'Пожелание внутри', 'badge'),
+      element('h3', game.name), element('p', game.description));
+    button(done ? 'Играть снова' : 'Играть', () => openGame(game), card)
+      .setAttribute('aria-label', (done ? 'Играть снова. ' : 'Играть. ') + game.name);
+    find('#game-list').append(card);
+    const wish = element('article', '', 'card');
+    wish.append(element('h3', game.name), element('p', done ? game.wish : 'Откроется после игры.'));
+    find('#wish-list').append(wish);
+  });
+  const allDone = unlocked.size === games.length;
+  find('#final-button').hidden = !allDone;
+  find('#final-copy').textContent = allDone ? 'Все пожелания собраны. Осталось открыть последний конверт.' : 'Откроется, когда соберёшь все пожелания.';
+}
+function celebrate() {
+  const layer = find('#confetti');
+  layer.replaceChildren();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  for (let index = 0; index < 38; index++) {
+    const bit = element('i', '');
+    bit.style.setProperty('--x', Math.random() * 100 + '%');
+    bit.style.setProperty('--color', colors[index % colors.length]);
+    bit.style.setProperty('--time', 1.4 + Math.random() * 1.5 + 's');
+    bit.style.setProperty('--delay', Math.random() * .45 + 's');
+    bit.style.setProperty('--drift', Math.random() * 150 - 75 + 'px');
+    layer.append(bit);
+  }
+  later(() => layer.replaceChildren(), 3600);
+}
+function resetDialog() {
+  clearTimers();
+  find('#confetti').replaceChildren();
+  play.replaceChildren();
+  notice.textContent = '';
+  again.hidden = true;
+}
+let returnTo;
+function openGame(game) {
+  if (!dialog.open) returnTo = document.activeElement;
+  resetDialog();
+  find('#dialog-title').textContent = game.name;
+  find('#instructions').textContent = game.description;
+  const finish = () => {
+    clearTimers();
+    unlocked.add(game.id);
+    try { localStorage.setItem(storageKey, JSON.stringify([...unlocked])); } catch {}
+    play.replaceChildren(element('h3', 'Пожелание открыто', 'reward'), element('p', game.wish, 'reward'));
+    notice.textContent = 'Собрано пожеланий: ' + unlocked.size + ' из ' + games.length;
+    again.hidden = false;
+    again.focus();
+    render();
+    celebrate();
+  };
+  again.onclick = () => openGame(game);
+  game.start(finish);
+  if (!dialog.open) dialog.showModal();
+  (play.querySelector('button') || find('#close')).focus();
+}
+function envelopes(finish) {
+  let opened = 0;
+  const parts = ['Папа,', 'с днём', 'рождения!'];
+  const grid = board();
+  parts.forEach((part, index) => {
+    const item = button('✉ ' + (index + 1), (selected) => {
+      selected.textContent = part;
+      selected.disabled = true;
+      opened++;
+      notice.textContent = 'Открыто ' + opened + ' из 3';
+      if (opened === parts.length) finish();
+      else grid.querySelector('button:not(:disabled)').focus();
+    }, grid);
+    item.setAttribute('aria-label', 'Открыть конверт ' + (index + 1));
+  });
+}
+function memory(finish) {
+  const symbols = ['☀','★','♥','◆'];
+  const grid = board('four large');
+  let first = null;
+  let locked = false;
+  let matches = 0;
+  shuffle([...symbols, ...symbols]).forEach((symbol, index) => {
+    const label = 'Карточка ' + (index + 1);
+    const item = button('?', (selected) => {
+      if (locked || first?.item === selected) return;
+      selected.textContent = symbol;
+      selected.setAttribute('aria-label', label + ' ' + symbol);
+      if (!first) {
+        first = {item:selected, symbol, label};
+        return;
+      }
+      const previous = first;
+      first = null;
+      if (previous.symbol === symbol) {
+        [previous.item, selected].forEach((card) => {
+          card.disabled = true;
+          card.classList.add('matched');
+        });
+        matches++;
+        notice.textContent = 'Найдено пар: ' + matches + ' из 4';
+        if (matches === symbols.length) finish();
+        else grid.querySelector('button:not(:disabled)').focus();
+        return;
+      }
+      locked = true;
+      notice.textContent = 'Карточки разные.';
+      later(() => {
+        previous.item.textContent = selected.textContent = '?';
+        previous.item.setAttribute('aria-label', previous.label);
+        selected.setAttribute('aria-label', label);
+        locked = false;
+      }, 800);
+    }, grid);
+    item.setAttribute('aria-label', label);
+  });
+}
+function word(finish) {
+  const answer = 'ЗДОРОВЬЕ';
+  const display = element('p', '· · · · · · · ·');
+  display.setAttribute('aria-live', 'polite');
+  play.append(display);
+  const grid = board('four large');
+  const chosen = [];
+  shuffle([...answer]).forEach((letter) => {
+    button(letter, (item) => {
+      chosen.push(item);
+      item.disabled = true;
+      const guess = chosen.map((selected) => selected.textContent).join('');
+      display.textContent = [...guess, ...Array(answer.length - guess.length).fill('·')].join(' ');
+      notice.textContent = guess.length === answer.length ? 'Почти! Убери буквы, чтобы попробовать ещё раз.' : '';
+      if (guess === answer) finish();
+      else (grid.querySelector('button:not(:disabled)') || undo).focus();
+    }, grid);
+  });
+  const undo = button('Убрать последнюю букву', () => {
+    const item = chosen.pop();
+    if (!item) return;
+    item.disabled = false;
+    display.textContent = [...chosen.map((selected) => selected.textContent), ...Array(answer.length - chosen.length).fill('·')].join(' ');
+    notice.textContent = '';
+    item.focus();
+  });
+  notice.textContent = 'Подсказка: этого обычно желают первым.';
+}
+function stars(finish) {
+  const locations = new Set(shuffle([...Array(12).keys()]).slice(0,5));
+  const grid = board('four large');
+  let found = 0;
+  for (let index = 0; index < 12; index++) {
+    const item = button('·', (selected) => {
+      const star = locations.has(index);
+      selected.textContent = star ? '★' : '×';
+      selected.setAttribute('aria-label', 'Клетка ' + (index + 1) + (star ? ', звезда' : ', пусто'));
+      selected.disabled = true;
+      if (star) {
+        selected.classList.add('matched');
+        found++;
+      }
+      notice.textContent = (star ? 'Звезда! ' : 'Пусто. ') + 'Найдено ' + found + ' из 5.';
+      if (found === locations.size) finish();
+      else grid.querySelector('button:not(:disabled)').focus();
+    }, grid);
+    item.setAttribute('aria-label', 'Клетка ' + (index + 1));
+  }
+}
+function lights(finish) {
+  const sequence = Array.from({length:4}, () => Math.floor(Math.random() * 4));
+  const grid = board('four');
+  let round = 2;
+  let position = 0;
+  let accepting = false;
+  const keys = [1,2,3,4].map((number, index) => button(String(number), () => {
+    if (!accepting) return;
+    if (index !== sequence[position]) {
+      accepting = false;
+      notice.textContent = 'Попробуем ту же последовательность ещё раз.';
+      later(showSequence, 950);
+      return;
+    }
+    position++;
+    if (position === round) {
+      accepting = false;
+      if (round === sequence.length) finish();
+      else {
+        round++;
+        notice.textContent = 'Верно! Следующая последовательность чуть длиннее.';
+        later(showSequence, 950);
+      }
+    } else notice.textContent = 'Верно: ' + position + ' из ' + round;
+  }, grid));
+  const replay = button('Показать последовательность', showSequence);
+  function showSequence() {
+    clearTimers();
+    accepting = false;
+    position = 0;
+    replay.disabled = true;
+    keys.forEach((key) => key.classList.remove('on'));
+    notice.textContent = 'Запоминай огоньки.';
+    sequence.slice(0, round).forEach((index, step) => {
+      later(() => {
+        keys[index].classList.add('on');
+        notice.textContent = 'Огонёк ' + (index + 1);
+      }, 350 + step * 900);
+      later(() => keys[index].classList.remove('on'), 900 + step * 900);
+    });
+    later(() => {
+      accepting = true;
+      replay.disabled = false;
+      notice.textContent = 'Твой ход. Нажми ' + round + ' огонька в том же порядке.';
+      keys[0].focus();
+    }, 350 + round * 900);
+  }
+}
+function quiz(finish) {
+  const questions = [
+    {question:'Какой месяц бывает самым коротким?', options:['Январь','Февраль','Март'], answer:'Февраль'},
+    {question:'Какой ключ можно увидеть в начале нотной строки?', options:['Скрипичный','Дверной','Гаечный'], answer:'Скрипичный'},
+    {question:'Что обычно загадывают, задувая свечи на торте?', options:['Загадку','Пароль','Желание'], answer:'Желание'}
+  ];
+  let index = 0;
+  function show() {
+    const current = questions[index];
+    const stack = element('div', '', 'stack');
+    play.replaceChildren(element('h3', current.question), stack);
+    notice.textContent = 'Вопрос ' + (index + 1) + ' из ' + questions.length;
+    current.options.forEach((option) => button(option, (item) => {
+      if (option !== current.answer) {
+        item.disabled = true;
+        notice.textContent = 'Попробуй другой вариант.';
+        stack.querySelector('button:not(:disabled)').focus();
+        return;
+      }
+      index++;
+      if (index === questions.length) finish();
+      else {
+        show();
+        play.querySelector('button').focus();
+      }
+    }, stack));
+  }
+  show();
+}
+find('#close').onclick = () => dialog.close();
+dialog.addEventListener('close', () => {
+  resetDialog();
+  if (returnTo?.isConnected) returnTo.focus();
+  else find('#games').querySelector('button').focus();
+});
+find('#final-button').onclick = () => {
+  returnTo = document.activeElement;
+  resetDialog();
+  find('#dialog-title').textContent = 'За тебя, папа!';
+  find('#instructions').textContent = 'С днём рождения! Пусть впереди будет много хороших дней, а один из них мы обязательно проведём вместе.';
+  play.append(element('p', 'Крепко обнимаю. Твоя Ира.', 'reward'));
+  dialog.showModal();
+  celebrate();
+};
+render();
+</script>
+</body>
+</html>
